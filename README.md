@@ -190,3 +190,23 @@ from real projects. That is runtime output, not part of the skill, so it is not 
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## Web development skills (third-party, MIT)
+
+The `web-dev/` folder holds web development skills I use every day but did **not** write. They
+are redistributed under their MIT licenses, with each upstream `LICENSE` and a `NOTICE.md` saying
+which files I changed.
+
+| Folder | Upstream | Skills |
+|---|---|---|
+| `web-dev/jeffallan/` | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | angular-architect, api-designer, django-expert, fastapi-expert, fullstack-guardian, graphql-architect, javascript-pro, laravel-specialist, nestjs-expert, nextjs-developer, php-pro, playwright-expert, rails-expert, react-expert, shopify-expert, typescript-pro, vue-expert, vue-expert-js, websocket-engineer, wordpress-pro |
+| `web-dev/greensock/` | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils |
+
+Eleven of the Jeffallan skills carry extra rules I added by hand; the `NOTICE.md` lists them. For
+the original versions, install from upstream.
+
+```bash
+cp -r claude-skills-public/web-dev/jeffallan/react-expert ~/.claude/skills/
+```
